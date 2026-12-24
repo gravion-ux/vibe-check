@@ -1,0 +1,8 @@
+{
+  "name": "vibe-check",
+  "description": "Check an AI-built app before you share the link",
+  "owner": {"name": "MD Anwar Nabil Araf"},
+  "plugins": [
+    {"name": "vibe-check", "source": "./", "description": "Find the mistakes AI-built apps ship with most, before a stranger does"}
+  ]
+}
