@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vibe-check"
+version = "0.1.0"
+description = "Find the mistakes AI-built apps ship with most, before a stranger does"
+readme = "README.md"
+license = "MIT"
+authors = [{name = "MD Anwar Nabil Araf"}]
+requires-python = ">=3.10"
+
+[project.urls]
+Homepage = "https://github.com/nabilaraf41/vibe-check"
+
+[project.scripts]
+vibe-check = "vibe_check:main"
+
+[tool.setuptools]
+py-modules = ["vibe_check"]
