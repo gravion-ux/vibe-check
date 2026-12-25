@@ -148,8 +148,8 @@ def check_s3(text):
     if not isinstance(statements, list):
         return
     scoped = ("sourcearn", "sourceaccount", "principalorgid", "principalarn",
-              "principalorgpaths", "ipaddress", "sourcevpc", "sourcevpce",
-              "username", "userid", "principaltype", "referer")
+              "principalorgpaths", "sourceip", "sourcevpc", "sourcevpce",
+              "username", "userid", "principaltype")
     principals = [m.start() for m in re.finditer(r'"Principal"', text)]
     for index, statement in enumerate(statements):
         if not isinstance(statement, dict) or "NotPrincipal" in statement or "NotAction" in statement:
